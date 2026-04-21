@@ -1,0 +1,69 @@
+body {
+  background-color: #9ab9db;
+}
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 10px;
+  background-color: #c2c7cd; 
+  padding: 10px;
+  border-radius: 12px;
+}
+
+
+tr, td, th {
+  border: none;
+}
+
+th {
+  background-color: #2f3e55;
+  color: white;
+  font-weight: bold;
+  padding: 6px;
+  border-radius: 8px;
+  font-size: 0.9em;
+}
+
+
+td {
+  background-color: #f2f2f2;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  vertical-align: middle;
+
+  /* efecto tarjeta */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+
+
+td p {
+  margin: 5px 0;
+  font-size: 0.9em;
+}
+
+
+.ancho {
+  width: 16%;
+}
+
+
+.descanso {
+  font-size: 2em;
+  background-color: #a6e22e;
+  border-radius: 12px;
+
+  
+  box-shadow: 0 6px 10px rgba(0,0,0,0.25);
+
+  transition: transform 0.3s ease;
+}
+
+td.descanso:nth-child(odd) {
+  transform: rotate(8deg);
+}
+
+td.descanso:nth-child(even) {
+  transform: rotate(-8deg);
+}
